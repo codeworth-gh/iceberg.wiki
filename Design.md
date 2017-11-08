@@ -16,5 +16,5 @@
 
 # Backup and Restore
 
-* https://github.com/hilel14/glacier-backup/wiki/Backup
+* [Backup](Backup)
 * [Restore](Restore)
