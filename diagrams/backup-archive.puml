@@ -1,0 +1,24 @@
+@startuml
+
+title Backup archive \n
+
+start
+if (backup type) is (full) then
+    :Create new digest set;
+else (incremental)
+    :Init digest set based on previous snapshot;
+endif
+:Create new snapshot map;
+:Walk the backup folder file tree;
+while (folder has more files?) is (yes)
+    :Calculate digest;
+    if (digest set contains this digest?) then (no)
+        :Add file to archive;
+    endif
+    :Add digest and path to snapshot map;
+endwhile
+:Upload archive (if not empty);
+:Save snapshot map;
+end
+
+@enduml

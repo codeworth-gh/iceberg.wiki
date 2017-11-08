@@ -1,0 +1,23 @@
+@startuml
+
+title Restore archives \n
+
+start
+:Download all archives in valult;
+:Extract first archive as base folder;
+while (more archives?) is (yes)
+    :Extract archive and walk the file tree;
+    while (more files?) is (yes)
+        :Move file from current archive to the same relative path in base folder \n (Overwrite existing);
+    endwhile (no)
+endwhile (no)
+    :Load snapshot from last archive;
+    :Walk the base folder file tree;
+    while (more files?) is (yes)
+        if (snapshot contains file path?) is (no) then
+            :Delete file;
+        endif
+    endwhile (no)
+end
+
+@enduml
