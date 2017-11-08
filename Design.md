@@ -16,5 +16,5 @@
 
 # Backup and Restore
 
-* [Backup](Backup.md)
-* [Restore](Restore.md)
+* https://github.com/hilel14/glacier-backup/wiki/Backup.md
+* https://github.com/hilel14/glacier-backup/wiki/Restore.md
