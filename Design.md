@@ -17,5 +17,4 @@
 # Backup and Restore
 
 * [Backup](Backup.md)
-* [Restore]
-* [a relative link](Restore.md)
+* [Restore](Restore.md)
