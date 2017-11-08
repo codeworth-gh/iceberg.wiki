@@ -1,1 +1,1 @@
-Welcome to the glacier-backup wiki!
+Welcome to the Iceberg wiki!
