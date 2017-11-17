@@ -14,7 +14,8 @@
 
 * The full backup archive should always be the first one the the vault.
 
-# Backup and Restore
+# Backup logic
+<img alt="Backup logic" src="diagrams/backup-archive.png" />
 
-* [Backup](Backup)
-* [Restore](Restore)
+# Restore logic
+<img alt="Restore logic" src="diagrams/restore-archive.png" />
