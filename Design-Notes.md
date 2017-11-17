@@ -18,4 +18,4 @@
 <img alt="Backup logic" src="diagrams/backup-archive.png" />
 
 # Restore logic
-<img alt="Restore logic" src="diagrams/restore-archive.png" />
+<img alt="Restore logic" src="diagrams/restore-archives.png" />
