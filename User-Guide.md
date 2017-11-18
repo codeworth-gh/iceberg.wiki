@@ -8,5 +8,5 @@
 # Iceberg setup
 0. Prerequisites: Java
 0. Download Iceberg package and extract it to $APP_HOME (example: /opt/hilel14/iceberg)
-0. Edit $APP_HOME/resources/iceberg.properties. Make sure **glacier.region** is correct. Leave **exclude.pattern** empty to include all files as default.
+0. Edit $APP_HOME/resources/iceberg.conf.xml and adjust all properties to your system.
 0. Run bin/backup.sh or bin\backup.bat
