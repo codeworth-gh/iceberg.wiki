@@ -2,7 +2,7 @@ Iceberg is a free backup utility, intended for system administrators and others 
 
 1. Incremental and full backup
 1. Upload to AWS [Glacier](https://aws.amazon.com/glacier/) (also download, of course)
-1. Multiple restore points
+1. Restore to multiple points in time
 1. Filters to exclude files, based on regular-expressions.
 
 
