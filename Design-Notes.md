@@ -8,7 +8,7 @@
 
 * Each glacier archive correspond to one zip or tar file.
 
-* Each archive should contain a snapshot of backup folder (file-digest to file-path map).
+* Each archive should contain a snapshot of backup folder (a map of file-hash to  a list of paths).
 
 * Each vault should contain one full backup archive and one or more incremental backup archives.
 
