@@ -1,6 +1,6 @@
 # AWS Glacier tools and terminology
 
-* AWS Glacier basic elements are **vaults** and **archives**. 
+* AWS [Glacier](https://aws.amazon.com/glacier/) basic elements are **vaults** and **archives**. 
   Each vault contain one or more archives.
   Each archive has a description, size and creation date.
 
