@@ -12,7 +12,7 @@
 
 * Each vault should contain one full backup archive and one or more incremental backup archives.
 
-* The full backup archive should always be the first one the the vault.
+* The full backup archive should always be the first one in the vault.
 
 # Backup logic
 <img alt="Backup logic" src="diagrams/backup-archive.png" />
