@@ -1,6 +1,6 @@
 # Glacier access policy example
 
-This is a simple example how to create Glacier access policy. See AWS documentation for more details.
+This is a simple example how to create Glacier access policy. See AWS [documentation](https://aws.amazon.com/documentation) for more details.
 
 ## Create user and security credentials
 
