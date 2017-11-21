@@ -5,10 +5,9 @@ This is a simple example of how to create Glacier access policy. See AWS [docume
 ## Create user and security credentials
 
 * Open **Services** menu and select **IAM** (Security, Identity & Compliance group)
-* Users
-* Add user
-* Add security credentials to that user
-* Create access key and download it to the client machine
+* Select **Users** (under  IAM Resources)
+* Add a user 
+* Select **security credentials** tab, create access key and download it to the client machine.
 
 ## Grant access to the user
 
