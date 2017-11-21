@@ -1,11 +1,10 @@
 # Glacier access policy example
 
-This is a simple example how to create Glacier access policy. See AWS [documentation](https://aws.amazon.com/documentation) for more details.
+This is a simple example of how to create Glacier access policy. See AWS [documentation](https://aws.amazon.com/documentation) for more details.
 
 ## Create user and security credentials
 
-* Services
-* Security, Identity & Compliance / IAM
+* Open **Services** menu and select **IAM** (Security, Identity & Compliance group)
 * Users
 * Add user
 * Add security credentials to that user
