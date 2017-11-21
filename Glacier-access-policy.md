@@ -9,7 +9,7 @@ This is a simple example how to create Glacier access policy. See AWS documentat
 * Users
 * Add user
 * Add security credentials to that user
-* Create access key (download immedatly)
+* Create access key and download it
 
 ## Grant access to the user
 
