@@ -1,4 +1,4 @@
-Iceberg is a free backup utility, intended for system administrators and others who feel comfortable using command-line interface to perform technical stuff. Its Features include:
+Iceberg is a free backup utility, intended for system administrators and others who feel comfortable using command-line interface and manually editing configuration files. Its Features include:
 
 1. Incremental and full backup
 1. Upload to AWS [Glacier](https://aws.amazon.com/glacier/) (also download, of course)
